@@ -3,8 +3,384 @@
   "WorkspaceRootPath": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\roomtypesearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\roomtypesearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\cancellationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\cancellationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\cancellationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\cancellationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\updaterefundstatusresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\updaterefundstatusresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\updaterefundstatusrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\updaterefundstatusrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\processrefundresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\processrefundresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\processrefundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\processrefundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\cancellationforrefundresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\cancellationforrefundresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\reviewcancellationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\reviewcancellationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\reviewcancellationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\reviewcancellationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\calculatecancellationchargesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\calculatecancellationchargesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\calculatecancellationchargesreuestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\calculatecancellationchargesreuestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\createcancellationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\createcancellationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\allcancellationsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\allcancellationsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\allcancellationsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\allcancellationsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\createcancellationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\createcancellationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\cancellationdtos\\cancellationpoliciesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\cancellationdtos\\cancellationpoliciesresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\updatepaymentstatusresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\updatepaymentstatusresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\updatepaymentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\updatepaymentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\processpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\processpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\processpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\processpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\addgueststoreservationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\addgueststoreservationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\addgueststoreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\addgueststoreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\createreservationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\createreservationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\roomcostsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\roomcostsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\bookingdtos\\roomcostsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\bookingdtos\\roomcostsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\hotelsearchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\hotelsearchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\hotelsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\hotelsearchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\roomdetailswithamenitiessearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\roomdetailswithamenitiessearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\roomsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\roomsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\amenitysearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\amenitysearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\customhotelsearchcriteriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\customhotelsearchcriteriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\pricerangehotelsearchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\pricerangehotelsearchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\hotelsearchdtos\\availabilityhotelsearchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\hotelsearchdtos\\availabilityhotelsearchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\customvalidator\\pricerangevalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\customvalidator\\pricerangevalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\customvalidator\\futuredatevalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\customvalidator\\futuredatevalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\customvalidator\\dategreaterthanvalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\customvalidator\\dategreaterthanvalidationattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\hotelbookingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\hotelbookingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\roomamenitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\roomamenitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\roomamenityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\roomamenityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomamenitydtos\\roomamenitiesbulkinsertupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomamenitydtos\\roomamenitiesbulkinsertupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomamenitydtos\\fetchroomamenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomamenitydtos\\fetchroomamenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomamenitydtos\\roomamenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomamenitydtos\\roomamenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomamenitydtos\\roomamenitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomamenitydtos\\roomamenitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomamenitydtos\\amenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomamenitydtos\\amenityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\amenitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\amenitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\amenityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\amenityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenitystatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenitystatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenitybulkoperationresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenitybulkoperationresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenityfetchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenityfetchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenitydetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenitydetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenitydeleteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenitydeleteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenityupdateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenityupdateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenityupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenityupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenityinsertresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenityinsertresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\amenitydtos\\amenityinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\amenitydtos\\amenityinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\getallroomsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\getallroomsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\roomdetailsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\roomdetailsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\deleteroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\deleteroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\updateroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\updateroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\updateroomrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\updateroomrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\createroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\createroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomdtos\\createroomrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomdtos\\createroomrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\createroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\createroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\roomtypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\roomtypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\updateroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\updateroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\updateroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\updateroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\deleteroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\deleteroomtyperesponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\createroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\createroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\roomtypedtos\\roomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\roomtypedtos\\roomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\updateuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\updateuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\userroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\userroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\extensions\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\extensions\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\loginuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\loginuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\deleteuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\deleteuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\createuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\createuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\userroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\userroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\dtos\\userdtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\dtos\\userdtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\hotelbookingapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\hotelbookingapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|c:\\users\\ahp\\desktop\\project\\hotelbooking\\hotelbookingapi\\hotelbookingapi\\hotelbookingapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{63DBA39A-3D21-45CF-8961-BAA6E3C6FB32}|HotelBookingAPI\\HotelBookingAPI.csproj|solutionrelative:hotelbookingapi\\hotelbookingapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,20 +390,1229 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CancellationController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\CancellationController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\CancellationController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\CancellationController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\CancellationController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAiwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:45:21.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CancellationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\CancellationRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\CancellationRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\CancellationRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\CancellationRepository.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAiwF0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:44:42.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateRefundStatusResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:44:03.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateRefundStatusRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\UpdateRefundStatusRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:43:39.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Program.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:42:27.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateReservationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:13:44.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "RoomTypeSearchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomTypeSearchDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomTypeSearchDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomTypeSearchDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomTypeSearchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:47:45.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProcessRefundResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:43:10.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProcessRefundRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ProcessRefundRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:37:13.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CancellationForRefundResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationForRefundResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationForRefundResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationForRefundResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationForRefundResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:36:46.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReviewCancellationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:36:21.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReviewCancellationRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\ReviewCancellationRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:35:41.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CalculateCancellationChargesResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:33:40.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CalculateCancellationChargesReuestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesReuestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesReuestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesReuestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CalculateCancellationChargesReuestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:29:07.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AllCancellationsResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:28:33.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllCancellationsRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\AllCancellationsRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:28:07.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateCancellationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:26:49.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateCancellationRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CreateCancellationRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:26:24.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CancellationPoliciesResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationPoliciesResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationPoliciesResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationPoliciesResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\CancellationDTOs\\CancellationPoliciesResponseDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:24:12.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAiwIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:20:50.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\ReservationRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\ReservationRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\ReservationRepository.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAiwMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:19:12.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdatePaymentStatusResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:18:37.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdatePaymentStatusDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\UpdatePaymentStatusDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:18:06.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProcessPaymentResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:17:41.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProcessPaymentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\ProcessPaymentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:16:56.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddGuestsToReservationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:16:32.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddGuestsToReservationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\AddGuestsToReservationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:15:34.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "APIResponse.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Models\\APIResponse.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Models\\APIResponse.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Models\\APIResponse.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Models\\APIResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:43:29.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateReservationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\CreateReservationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:14:25.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RoomCostsResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:12:18.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoomCostsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\BookingDTOs\\RoomCostsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:55:54.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HotelSearchController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\HotelSearchController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\HotelSearchController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\HotelSearchController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\HotelSearchController.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAiwPoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:54:03.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HotelSearchRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\HotelSearchRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\HotelSearchRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\HotelSearchRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\HotelSearchRepository.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAqwCMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:53:03.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoomDetailsWithAmenitiesSearchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomDetailsWithAmenitiesSearchDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomDetailsWithAmenitiesSearchDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomDetailsWithAmenitiesSearchDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomDetailsWithAmenitiesSearchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:49:23.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AmenitySearchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AmenitySearchDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AmenitySearchDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AmenitySearchDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AmenitySearchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:48:49.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RoomSearchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomSearchDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomSearchDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomSearchDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\RoomSearchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:48:07.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CustomHotelSearchCriteriaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\CustomHotelSearchCriteriaDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\CustomHotelSearchCriteriaDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\CustomHotelSearchCriteriaDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\CustomHotelSearchCriteriaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:47:01.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PriceRangeHotelSearchRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\PriceRangeHotelSearchRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\PriceRangeHotelSearchRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\PriceRangeHotelSearchRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\PriceRangeHotelSearchRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:46:31.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AvailabilityHotelSearchRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AvailabilityHotelSearchRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AvailabilityHotelSearchRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AvailabilityHotelSearchRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\HotelSearchDTOs\\AvailabilityHotelSearchRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:45:59.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PriceRangeValidationAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\PriceRangeValidationAttribute.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\CustomValidator\\PriceRangeValidationAttribute.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\PriceRangeValidationAttribute.cs",
+              "RelativeToolTip": "HotelBookingAPI\\CustomValidator\\PriceRangeValidationAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:44:16.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DateGreaterThanValidationAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\DateGreaterThanValidationAttribute.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\CustomValidator\\DateGreaterThanValidationAttribute.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\DateGreaterThanValidationAttribute.cs",
+              "RelativeToolTip": "HotelBookingAPI\\CustomValidator\\DateGreaterThanValidationAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:39:26.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FutureDateValidationAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\FutureDateValidationAttribute.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\CustomValidator\\FutureDateValidationAttribute.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\CustomValidator\\FutureDateValidationAttribute.cs",
+              "RelativeToolTip": "HotelBookingAPI\\CustomValidator\\FutureDateValidationAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:38:32.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RoomAmenityController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomAmenityController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\RoomAmenityController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomAmenityController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\RoomAmenityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:36:07.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RoomAmenityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomAmenityRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\RoomAmenityRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomAmenityRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\RoomAmenityRepository.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAA2wNMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:34:34.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RoomAmenitiesBulkInsertUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenitiesBulkInsertUpdateDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenitiesBulkInsertUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenitiesBulkInsertUpdateDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenitiesBulkInsertUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:32:55.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FetchRoomAmenityResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\FetchRoomAmenityResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\FetchRoomAmenityResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\FetchRoomAmenityResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\FetchRoomAmenityResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:32:00.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RoomAmenityResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:28:35.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RoomAmenityDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\RoomAmenityDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:27:57.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HotelBookingAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.csproj",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\HotelBookingAPI.csproj",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.csproj",
+              "RelativeToolTip": "HotelBookingAPI\\HotelBookingAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-13T07:40:45.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AmenityResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\AmenityResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\AmenityResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\AmenityResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomAmenityDTOs\\AmenityResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T11:29:03.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AmenityController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\AmenityController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\AmenityController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\AmenityController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\AmenityController.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAiwL0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:42:03.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AmenityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\AmenityRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\AmenityRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\AmenityRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\AmenityRepository.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAiwOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:40:52.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AmenityStatusDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityStatusDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityStatusDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityStatusDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityStatusDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:40:19.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AmenityBulkOperationResultDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityBulkOperationResultDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityBulkOperationResultDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityBulkOperationResultDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityBulkOperationResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:39:59.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AmenityFetchResultDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityFetchResultDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityFetchResultDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityFetchResultDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityFetchResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:39:36.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AmenityDetailsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDetailsDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDetailsDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDetailsDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDetailsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:39:14.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AmenityDeleteResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDeleteResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDeleteResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDeleteResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityDeleteResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:38:44.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AmenityUpdateResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:38:21.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AmenityUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:37:35.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AmenityInsertResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:37:11.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AmenityInsertDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\AmenityDTOs\\AmenityInsertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:36:47.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:09:32.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "RoomRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\RoomRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\RoomRepository.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAkwL0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:08:22.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "GetAllRoomsRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\GetAllRoomsRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\GetAllRoomsRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\GetAllRoomsRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\GetAllRoomsRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:07:52.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RoomDetailsResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\RoomDetailsResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\RoomDetailsResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\RoomDetailsResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\RoomDetailsResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:07:23.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DeleteRoomResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\DeleteRoomResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\DeleteRoomResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\DeleteRoomResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\DeleteRoomResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:06:46.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "UpdateRoomResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:06:17.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "UpdateRoomRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\UpdateRoomRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:05:43.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CreateRoomResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:04:58.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CreateRoomRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomRequestDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomRequestDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomDTOs\\CreateRoomRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:04:30.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "RoomTypeController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomTypeController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\RoomTypeController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\RoomTypeController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\RoomTypeController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAiwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:50:10.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "RoomTypeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomTypeRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\RoomTypeRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\RoomTypeRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\RoomTypeRepository.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAiwM0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:49:23.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "UpdateRoomTypeResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:48:58.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UpdateRoomTypeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\UpdateRoomTypeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:48:29.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DeleteRoomTypeResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\DeleteRoomTypeResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\DeleteRoomTypeResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\DeleteRoomTypeResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\DeleteRoomTypeResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:48:07.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CreateRoomTypeResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:47:39.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CreateRoomTypeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\CreateRoomTypeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:47:12.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DataReaderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Extensions\\DataReaderExtensions.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Extensions\\DataReaderExtensions.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Extensions\\DataReaderExtensions.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Extensions\\DataReaderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:42:34.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "RoomTypeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\RoomTypeDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\RoomTypeDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\RoomTypeDTOs\\RoomTypeDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\RoomTypeDTOs\\RoomTypeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:40:27.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAADgv4cAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:33:24.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Connection\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Connection\\SqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Connection\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Connection\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:41:18.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "UpdateUserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:28:29.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "UserRoleResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:27:41.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "UpdateUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:26:13.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "DeleteUserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\DeleteUserResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\DeleteUserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\DeleteUserResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\DeleteUserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:28:56.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "LoginUserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:29:47.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "UserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\UserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\UserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:30:17.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "HotelBookingAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAASwH8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:34:03.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "CreateUserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserResponseDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserResponseDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:28:05.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "UserRoleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\UserRoleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:27:09.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "LoginUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\LoginUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:26:39.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "CreateUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserDTO.cs",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserDTO.cs",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserDTO.cs",
+              "RelativeToolTip": "HotelBookingAPI\\DTOs\\UserDTOs\\CreateUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:25:43.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "HotelBookingAPI.http",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.http",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\HotelBookingAPI.http",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.http",
+              "RelativeToolTip": "HotelBookingAPI\\HotelBookingAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-13T08:22:08.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "HotelBookingAPI",
+              "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.csproj",
+              "RelativeDocumentMoniker": "HotelBookingAPI\\HotelBookingAPI.csproj",
+              "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\HotelBookingAPI.csproj",
+              "RelativeToolTip": "HotelBookingAPI\\HotelBookingAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-13T07:44:41.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\appsettings.json",
               "RelativeDocumentMoniker": "HotelBookingAPI\\appsettings.json",
               "ToolTip": "C:\\Users\\AHP\\Desktop\\PROJECT\\HotelBooking\\HotelBookingAPI\\HotelBookingAPI\\appsettings.json",
               "RelativeToolTip": "HotelBookingAPI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-13T07:38:23.084Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-13T07:38:23.084Z"
             }
           ]
         }
